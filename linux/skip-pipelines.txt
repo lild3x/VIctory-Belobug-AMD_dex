@@ -1,0 +1,48 @@
+# Shader programs of the title whose draws and dispatches are left out (VICTORY_SKIP_PIPELINES),
+# one 16-hex-digit fingerprint per line. They are ray-tracing work that nothing reads while ray
+# tracing is off (no structure builder): skinning for the ray-tracing structures, and one copy
+# pass. Leaving them out took the first mission from ~6.5 to ~9.7 fps here with the same picture.
+# play.sh adds one more unless VICTORY_LINUX_REFLECTIONS=1: 2cc4c197ee29e291, the reflections'
+# tile pass, which without ray tracing gives purple, glowing irises.
+cfd83392ec9ae408
+81dc252c4d183e30
+6b39336022e5e663
+ced45910ad577dcb
+207bf7d2f14a87e6
+2cb480030989538a
+c7aef9c89f12051f
+3cf39f4495b908d0
+9db486cee396e315
+96d1ef386a0ddcfb
+cb90a66c7fe122aa
+d28b4922384831fe
+822e62ded676ef45
+ca2c77616107b128
+c7213dc64c67638b
+cd34b8dd52ee5c0c
+60b09004fef7f2f1
+9ffcaff533995118
+827b309e779552d7
+82a2ad6d07417d36
+90a0692af4320129
+b8e420aac4197681
+904e7a51e3fab26c
+dd24ff46af3ae6ee
+71ab19b0a4669299
+8f9eb68d0c6dd5cf
+c968414adaaeb93d
+77edaab306206e9a
+d3022ba8427bc72c
+4518151afe8c6c09
+e06a21f3cea46973
+b5a672a450b321e2
+878933b499cfa14d
+f16876929fa64f9f
+023439f44041b689
+75bd00da58a1615c
+a567b9ef845fb680
+aff8936db59182b7
+409e2cddc90b6d0d
+952fd529dd779b27
+1a77e876755eff12
+64fe9fa3cb71d57f
