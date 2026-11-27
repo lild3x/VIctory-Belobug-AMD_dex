@@ -26,6 +26,9 @@ mod console_insn;
 mod crash;
 #[cfg(windows)]
 pub mod crashlog;
+// Renderer port #2 (from the AMD fork): the title's descriptor record stores patched.
+#[cfg(windows)]
+pub mod descriptor_sites;
 pub mod prepare;
 pub(crate) mod publish;
 pub mod resolve;
